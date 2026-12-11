@@ -1,121 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mohammed Amine Zouane - Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Portfolio de Mohammed Amine Zouane, ingénieur logiciel et développeur Full-Stack." />
+  <title>Mohammed Amine Zouane — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#151318;--paper:#f5f2ec;--lime:#c9ff38;--violet:#7657ff;--orange:#ff714b;--line:rgba(21,19,24,.16)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Manrope,sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+    nav{position:fixed;z-index:20;top:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:8px;background:rgba(245,242,236,.82);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:99px;box-shadow:0 8px 40px #1a152012}
+    nav a,nav button{border:0;background:none;color:inherit;text-decoration:none;font:600 14px Manrope;padding:9px 14px;border-radius:99px;cursor:pointer}nav a:hover{background:var(--ink);color:white}.lang{background:var(--lime)!important;color:var(--ink)!important}
+    main{max-width:1240px;margin:auto;padding:0 28px}.hero{min-height:100vh;padding:132px 0 60px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:58px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;font:500 13px DM Mono;text-transform:uppercase;letter-spacing:.08em}.eyebrow:before{content:"";width:10px;height:10px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px #c9ff3833}
+    h1{font-size:clamp(58px,8vw,112px);line-height:.86;letter-spacing:-.075em;margin:26px 0 34px;font-weight:800}.outline{-webkit-text-stroke:2px var(--ink);color:transparent;display:block}.intro{font-size:19px;max-width:650px;margin:0 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border:1px solid var(--ink);border-radius:2px;color:inherit;text-decoration:none;font-weight:700;transition:.2s}.btn.primary{background:var(--ink);color:white}.btn:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 var(--violet)}.team-quote{position:relative;max-width:650px;margin:28px 0 0;padding:18px 20px 18px 52px;border:1px solid rgba(255,255,255,.85);border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.6),rgba(201,255,56,.2));backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 14px 38px rgba(34,26,48,.08),inset 0 1px 0 #fff;font-weight:600;font-size:15px}.team-quote:before{content:"“";position:absolute;left:17px;top:3px;color:var(--violet);font:800 50px/1 Manrope}.team-quote p{margin:0}.team-quote cite{display:block;margin-top:5px;color:#655f69;font:500 12px DM Mono;text-transform:uppercase;letter-spacing:.06em;font-style:normal}
+    .portrait-wrap{position:relative;max-width:510px;margin:auto}.portrait-bg{position:absolute;inset:10% -7% -4% 7%;background:var(--violet);border-radius:50% 44% 48% 42%;transform:rotate(6deg)}.portrait{position:relative;aspect-ratio:4/5;overflow:hidden;border:2px solid var(--ink);border-radius:50% 44% 48% 42%;transform:rotate(-2deg);background:#ddd}.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:saturate(.92) contrast(1.03)}
+    .sticker{position:absolute;right:-22px;top:8%;width:120px;height:120px;background:var(--lime);border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;text-align:center;font:600 13px DM Mono;transform:rotate(10deg);animation:float 3s ease-in-out infinite}.code-tag{position:absolute;left:-35px;bottom:7%;background:var(--orange);border:2px solid var(--ink);padding:13px 18px;font:500 14px DM Mono;transform:rotate(-5deg)}@keyframes float{50%{transform:translateY(-10px) rotate(6deg)}}
+    section{padding:110px 0;border-top:1px solid var(--line)}.section-head{display:grid;grid-template-columns:1fr 1.5fr;gap:30px;margin-bottom:58px}.num{font:500 13px DM Mono;color:var(--violet)}h2{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.055em;margin:0}.lead{font-size:19px;margin:12px 0 0;max-width:620px}
+    .projects{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;position:relative}.project{grid-column:span 7;min-height:390px;border:1px solid rgba(255,255,255,.72);border-radius:28px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;background:rgba(255,255,255,.48);backdrop-filter:blur(18px) saturate(145%);-webkit-backdrop-filter:blur(18px) saturate(145%);box-shadow:0 20px 60px rgba(34,26,48,.11),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}.project:hover{transform:translateY(-9px) rotate(-.35deg);border-color:rgba(255,255,255,.98);box-shadow:0 30px 75px rgba(64,42,112,.2),0 0 0 1px rgba(118,87,255,.12),inset 0 1px 0 #fff}.project:nth-child(2){grid-column:span 5;background:linear-gradient(135deg,rgba(201,255,56,.7),rgba(255,255,255,.38))}.project:nth-child(3){grid-column:span 5;background:linear-gradient(135deg,rgba(118,87,255,.78),rgba(151,127,255,.48));color:white}.project:nth-child(4){grid-column:span 7;background:linear-gradient(135deg,rgba(21,19,24,.9),rgba(62,48,80,.72));color:white}.project:nth-child(5){grid-column:span 7;background:linear-gradient(135deg,rgba(255,113,75,.72),rgba(255,255,255,.4))}.project:nth-child(6){grid-column:span 5;background:linear-gradient(135deg,rgba(255,255,255,.68),rgba(201,255,56,.22))}.project:before{content:"";position:absolute;left:5%;right:5%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent)}.project:after{content:attr(data-mark);position:absolute;right:-10px;bottom:-62px;font-size:190px;font-weight:800;opacity:.08;line-height:1}.project h3{font-size:30px;line-height:1.1;margin:0 0 12px}.project p{max-width:500px}.tags{display:flex;gap:7px;flex-wrap:wrap;position:relative;z-index:1}.tag{border:1px solid currentColor;border-radius:99px;padding:6px 11px;font:500 12px DM Mono;background:rgba(255,255,255,.14);backdrop-filter:blur(8px)}
+    .timeline{display:grid;gap:14px}
+    .job{min-width:0;border:1px solid rgba(255,255,255,.8);border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.6),rgba(255,255,255,.26));box-shadow:0 14px 38px rgba(34,26,48,.08),inset 0 1px 0 #fff}
+    .job-toggle{display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:28px;align-items:start;padding:28px;border-radius:inherit;list-style:none;cursor:pointer}
+    .job-toggle::-webkit-details-marker{display:none}
+    .job-toggle:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+    .date,.place{font:500 13px DM Mono}
+    .job-title{display:block;font-weight:800;font-size:23px;margin:0 0 5px}
+    .company{color:#655f69}
+    .job-side{display:flex;flex-direction:column;align-items:flex-end;gap:18px}
+    .project-toggle{display:inline-flex;padding:8px 12px;border-radius:99px;background:var(--ink);color:#fff;font:500 14px/1.35 DM Mono,monospace}
+    .job-toggle:hover .project-toggle,.job-toggle:focus-visible .project-toggle{background:#5635dd}
+    .job .when-open,.job[open] .when-closed{display:none}
+    .job[open] .when-open{display:inline}
+    .job-content{margin:0 28px 28px;padding:18px 0 0;border-top:1px solid var(--line)}
+    .job-content p{max-width:70ch;margin:0}
+    .job-content p+p{margin-top:12px}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skill-group{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.8);border-radius:24px;padding:24px;min-height:210px;background:linear-gradient(145deg,rgba(255,255,255,.64),rgba(255,255,255,.26));backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:0 16px 45px rgba(34,26,48,.1),inset 0 1px 0 #fff;transition:transform .3s ease,box-shadow .3s ease}.skill-group:nth-child(2){background:linear-gradient(145deg,rgba(255,113,75,.68),rgba(255,255,255,.3))}.skill-group:nth-child(3){background:linear-gradient(145deg,rgba(201,255,56,.52),rgba(255,255,255,.3))}.skill-group:nth-child(4){background:linear-gradient(145deg,rgba(118,87,255,.6),rgba(255,255,255,.26));color:#fff}.skill-group:before{content:"";position:absolute;width:150px;height:70px;top:-48px;left:12%;background:rgba(255,255,255,.55);filter:blur(24px);transform:rotate(-12deg)}.skill-group:hover{transform:translateY(-7px);box-shadow:0 25px 60px rgba(64,42,112,.18),inset 0 1px 0 #fff}.skill-group h3{position:relative;font:600 14px DM Mono;text-transform:uppercase}.skill-group p{position:relative;font-weight:600;font-size:18px}.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.cert{position:relative;overflow:hidden;min-height:150px;padding:25px;border:1px solid rgba(255,255,255,.8);border-radius:22px;display:flex;gap:22px;align-items:flex-start;background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.25));backdrop-filter:blur(18px) saturate(145%);-webkit-backdrop-filter:blur(18px) saturate(145%);box-shadow:0 15px 42px rgba(34,26,48,.09),inset 0 1px 0 #fff;transition:transform .3s ease,box-shadow .3s ease}.cert:nth-child(3n){background:linear-gradient(135deg,rgba(201,255,56,.6),rgba(255,255,255,.32))}.cert:nth-child(4n){background:linear-gradient(135deg,rgba(118,87,255,.72),rgba(174,155,255,.36));color:#fff}.cert:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 15%,rgba(255,255,255,.34) 42%,transparent 65%);transform:translateX(-120%);transition:transform .7s ease;pointer-events:none}.cert:hover{transform:translateY(-6px);box-shadow:0 24px 58px rgba(64,42,112,.18),inset 0 1px 0 #fff}.cert:hover:after{transform:translateX(120%)}.cert-no{position:relative;z-index:1;font:500 13px DM Mono;opacity:.7}.cert h3{position:relative;z-index:1;font-size:19px;line-height:1.35;margin:0 0 7px}.cert p{position:relative;z-index:1;margin:0;font:500 13px DM Mono;opacity:.7}
+    .contact{background:var(--ink);color:white;margin:70px -28px 0;padding:90px max(28px,calc((100vw - 1240px)/2));display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:end}.contact h2{font-size:clamp(52px,8vw,106px)}.contact a{color:white;text-decoration:none}.contact-list{display:grid;gap:14px;font-size:18px}.contact-item,.phone-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;border:0;border-bottom:1px solid #ffffff40;padding:0 0 10px;background:none;color:white;font:inherit;text-align:left;text-decoration:none;cursor:pointer;transition:color .2s,border-color .2s}.contact-item:hover,.contact-item:focus-visible,.phone-trigger:hover,.phone-trigger:focus-visible{color:var(--lime);border-color:var(--lime);outline:none}.phone-wrap{position:relative}.phone-trigger .chevron{transition:transform .25s}.phone-trigger[aria-expanded="true"] .chevron{transform:rotate(180deg)}.phone-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-height:0;opacity:0;overflow:hidden;transform:translateY(-6px);transition:max-height .3s ease,opacity .25s ease,transform .3s ease}.phone-actions.open{max-height:100px;opacity:1;transform:none;margin-top:12px}.phone-actions a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 12px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font:600 13px DM Mono;transition:transform .2s,background .2s,color .2s}.phone-actions a:hover{transform:translateY(-2px);background:var(--lime);color:var(--ink)}.phone-actions .call:hover{background:var(--violet);color:white}.contact-disabled{display:flex;justify-content:space-between;border-bottom:1px solid #ffffff24;padding-bottom:10px;color:#777}.contact-disabled small{font:500 11px DM Mono}.small{font:400 12px DM Mono;color:#aaa;margin-top:50px}
+    .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}.reveal.on{opacity:1;transform:none}
+    @media(max-width:850px){nav a:nth-child(2),nav a:nth-child(3),nav a:nth-child(4){display:none}.hero{grid-template-columns:1fr;padding-top:115px}.portrait-wrap{width:85%}.section-head,.contact{grid-template-columns:1fr}.projects{display:block}.project{margin-bottom:14px;min-height:330px}.job-toggle{grid-template-columns:1fr;gap:10px}.job-side{align-items:flex-start;gap:10px}.skills{grid-template-columns:1fr 1fr}.certs{grid-template-columns:1fr}.place{white-space:normal}}
+    @media(max-width:520px){main{padding:0 18px}h1{font-size:54px}.sticker{width:92px;height:92px;font-size:11px;right:-14px}.code-tag{left:-18px}.skills{grid-template-columns:1fr}.contact{margin-left:-18px;margin-right:-18px}}
+  </style>
 </head>
 <body>
-
-  <!-- ===== HERO ===== -->
-  <header class="hero" id="home">
-    <div class="container">
-      <h1>Mohammed Amine Zouane</h1>
-      <p class="tagline">Du code qui fonctionne, des images qui parlent, un design qui marque.</p>
-    </div>
+<nav aria-label="Navigation principale"><a href="#about" data-fr="Profil" data-en="Profile">Profil</a><a href="#projects" data-fr="Projets" data-en="Projects">Projets</a><a href="#experience" data-fr="Parcours" data-en="Journey">Parcours</a><a href="#certifications" data-fr="Certificats" data-en="Certificates">Certificats</a><a href="#contact">Contact</a><button class="lang" id="lang">EN</button></nav>
+<main>
+  <header class="hero" id="about">
+    <div><span class="eyebrow" data-fr="Disponible pour de nouvelles opportunités" data-en="Open to new opportunities">Disponible pour de nouvelles opportunités</span><h1>Mohammed<span class="outline">Amine.</span></h1><p class="intro" data-fr="Ingénieur logiciel et développeur Full-Stack. Je transforme des besoins métier complexes en produits numériques clairs, performants et fiables." data-en="Software engineer and Full-Stack developer. I turn complex business needs into clear, fast and reliable digital products.">Ingénieur logiciel et développeur Full-Stack. Je transforme des besoins métier complexes en produits numériques clairs, performants et fiables.</p><div class="actions"><a class="btn primary" href="#projects" data-fr="Voir mes projets ↘" data-en="View my work ↘">Voir mes projets ↘</a><a class="btn" href="#contact" data-fr="Me contacter" data-en="Contact me">Me contacter</a></div><blockquote class="team-quote"><p data-fr="J’aime les équipes où chacun peut poser des questions, partager ses idées et apprendre des autres." data-en="I like working in teams where everyone can ask questions, share ideas, and learn from each other.">J’aime les équipes où chacun peut poser des questions, partager ses idées et apprendre des autres.</p><cite data-fr="Mon état d’esprit" data-en="My mindset">Mon état d’esprit</cite></blockquote></div>
+    <div class="portrait-wrap"><div class="portrait-bg"></div><div class="portrait"><img src="assets/mohammed-amine.jpg" alt="Mohammed Amine Zouane"></div><div class="sticker">FULL-STACK<br>ENGINEER</div><div class="code-tag">&lt; build /&gt;</div></div>
   </header>
-
-  <!-- ===== A PROPOS ===== -->
-  <section class="about" id="about">
-    <div class="container about-content">
-      <div class="about-text">
-        <h2>À propos de moi</h2>
-        <p>
-          Développeur un peu geek sur les bords, vidéaste qui bidouille tout ce qui bouge,
-          et designer visuel avec une légère obsession pour les jolies interfaces. <br><br>
-          J’fais danser le code, je balance des idées sur l’écran, et parfois je me prends pour un sculpteur digital.
-          Franchement, créer, coder, shooter des vidéos : c’est juste ma manière de balancer des histoires à coup de pixels et d’imagination.
-        </p>
-      </div>
-      <div class="about-photo">
-        <img src="photo.jpg" alt="Photo de Mohammed Amine Zouane">
-      </div>
-    </div>
+  <section id="projects" class="reveal"><div class="section-head"><div><span class="num">01 / WORK</span><h2 data-fr="Projets sélectionnés" data-en="Selected work">Projets sélectionnés</h2></div><p class="lead" data-fr="Des applications métier conçues de bout en bout : architecture, interfaces, données et expérience utilisateur." data-en="End-to-end business applications: architecture, interfaces, data and user experience.">Des applications métier conçues de bout en bout : architecture, interfaces, données et expérience utilisateur.</p></div>
+    <div class="projects"><article class="project" data-mark="M"><div><span class="num">PROJET PHARE</span><h3>MotorGo</h3><p data-fr="Plateforme de souscription automobile développée pour moderniser un parcours métier critique, de l'affaire jusqu'à l'encaissement." data-en="Auto insurance subscription platform built to modernize a critical business journey, from case creation to payment.">Plateforme de souscription automobile développée pour moderniser un parcours métier critique, de l'affaire jusqu'à l'encaissement.</p></div><div class="tags"><span class="tag">Angular</span><span class="tag">ASP.NET Core</span><span class="tag">Oracle</span><span class="tag">JWT</span></div></article>
+    <article class="project" data-mark="G"><div><span class="num">MAINTENANCE</span><h3>GMAO-HTB</h3><p data-fr="Gestion des interventions et maintenance des postes haute tension." data-en="Intervention and high-voltage substation maintenance management.">Gestion des interventions et maintenance des postes haute tension.</p></div><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">PostgreSQL</span></div></article>
+    <article class="project" data-mark="B"><div><span class="num">FINTECH</span><h3>BudgetTrack</h3><p data-fr="Outil de gestion budgétaire et de suivi des dépenses pour professionnels." data-en="Budget and expense tracking tool for finance professionals.">Outil de gestion budgétaire et de suivi des dépenses pour professionnels.</p></div><div class="tags"><span class="tag">C#</span><span class="tag">ASP.NET</span><span class="tag">Blazor</span><span class="tag">SQL Server</span></div></article>
+    <article class="project" data-mark="AI"><div><span class="num">E-LEARNING</span><h3>LearnFlow</h3><p data-fr="Expérience d'apprentissage interactive avec personnalisation du parcours et outils de collaboration." data-en="Interactive learning experience with personalized paths and collaboration tools.">Expérience d'apprentissage interactive avec personnalisation du parcours et outils de collaboration.</p></div><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">AI</span></div></article>
+    <article class="project" data-mark="R"><div><span class="num" data-fr="GESTION" data-en="MANAGEMENT">GESTION</span><h3 data-fr="Gestion de restaurant" data-en="Restaurant management">Gestion de restaurant</h3><p data-fr="Application complète pour gérer les commandes, les clients, les serveurs et les administrateurs." data-en="Complete application for managing orders, customers, servers and administrators.">Application complète pour gérer les commandes, les clients, les serveurs et les administrateurs.</p></div><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span></div></article>
+    <article class="project" data-mark="P"><div><span class="num" data-fr="TEMPS RÉEL" data-en="REAL TIME">TEMPS RÉEL</span><h3 data-fr="Gestion de pharmacie" data-en="Pharmacy management">Gestion de pharmacie</h3><p data-fr="Suivi en temps réel des stocks et traçabilité des prescriptions." data-en="Real-time inventory monitoring and prescription traceability.">Suivi en temps réel des stocks et traçabilité des prescriptions.</p></div><div class="tags"><span class="tag">ASP.NET</span><span class="tag">Blazor</span></div></article></div>
   </section>
-
-  <!-- ===== COMPETENCES ===== -->
-  <section class="skills" id="skills">
-    <div class="container">
-      <h2>Mes Compétences</h2>
-
-      <div class="skill-category">
-        <h3>👨‍💻 Développement</h3>
-        <ul>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>React</li>
-          <li>PHP</li>
-          <li>Python</li>
-          <li>Git</li>
-        </ul>
+  <section id="experience" class="reveal"><div class="section-head"><div><span class="num">02 / EXPERIENCE</span><h2 data-fr="Expérience terrain" data-en="Field experience">Expérience terrain</h2></div><p class="lead" data-fr="Trois environnements professionnels, avec une même exigence : comprendre le besoin et livrer une solution utile." data-en="Three professional environments, one standard: understand the need and deliver something useful.">Trois environnements professionnels, avec une même exigence : comprendre le besoin et livrer une solution utile.</p></div><div class="timeline">
+    <details class="job">
+      <summary class="job-toggle">
+        <span class="date">FÉV — JUIL 2026</span>
+        <span><span class="job-title" data-fr="Développement de MotorGo" data-en="MotorGo development">Développement de MotorGo</span><span class="company">Sanlam Allianz</span></span>
+        <span class="job-side"><span class="place">Casablanca</span><span class="project-toggle"><span class="when-closed" data-fr="Consulter l’idée du projet" data-en="Explore the project idea">Consulter l’idée du projet</span><span class="when-open" data-fr="Masquer l’idée du projet" data-en="Hide the project idea">Masquer l’idée du projet</span></span></span>
+      </summary>
+      <div class="job-content">
+        <p data-fr="MotorGo simplifie la souscription d’assurance automobile chez Sanlam Allianz, pour un véhicule ou une flotte. Les intermédiaires d’assurance peuvent créer un devis, le convertir en police, générer les documents du contrat et traiter le paiement depuis une même application." data-en="MotorGo streamlines auto insurance for individual vehicles and fleets at Sanlam Allianz. Insurance intermediaries can create a quote, turn it into a policy, generate contract documents and process payment in one application.">MotorGo simplifie la souscription d’assurance automobile chez Sanlam Allianz, pour un véhicule ou une flotte. Les intermédiaires d’assurance peuvent créer un devis, le convertir en police, générer les documents du contrat et traiter le paiement depuis une même application.</p>
+        <p data-fr="J’ai analysé les besoins métier avec l’équipe et participé au développement de l’interface Angular et des API ASP.NET Core." data-en="I analyzed business requirements with the team and helped develop the Angular interface and ASP.NET Core APIs.">J’ai analysé les besoins métier avec l’équipe et participé au développement de l’interface Angular et des API ASP.NET Core.</p>
       </div>
- </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <h2>Contact</h2>
-
-      <!-- Boutons rapides -->
-      <div class="quick-contact">
-        <a class="btn primary" href="mailto:mohammedaminezn10@gmail.com">
-          <i class="fa-solid fa-envelope"></i> Me contacter par mail
-        </a>
-        <a class="btn" href="https://www.linkedin.com/in/mohammed-amine-zouane-b99729316" target="_blank">
-          <i class="fa-brands fa-linkedin"></i> LinkedIn
-        </a>
-       
+    </details>
+    <details class="job">
+      <summary class="job-toggle">
+        <span class="date">JUIL — SEP 2025</span>
+        <span><span class="job-title" data-fr="Développement de GMAO-HTB" data-en="GMAO-HTB development">Développement de GMAO-HTB</span><span class="company">ONEE</span></span>
+        <span class="job-side"><span class="place">Kénitra</span><span class="project-toggle"><span class="when-closed" data-fr="Consulter l’idée du projet" data-en="Explore the project idea">Consulter l’idée du projet</span><span class="when-open" data-fr="Masquer l’idée du projet" data-en="Hide the project idea">Masquer l’idée du projet</span></span></span>
+      </summary>
+      <div class="job-content">
+        <p data-fr="GMAO-HTB centralise la maintenance des postes haute tension de l’ONEE à Kénitra. Les équipes terrain peuvent planifier les opérations préventives et correctives, suivre leur avancement en temps réel et retrouver l’historique des interventions." data-en="GMAO-HTB centralizes maintenance for ONEE’s high-voltage substations in Kénitra. Field teams can schedule preventive and corrective maintenance, track progress in real time and review past interventions.">GMAO-HTB centralise la maintenance des postes haute tension de l’ONEE à Kénitra. Les équipes terrain peuvent planifier les opérations préventives et correctives, suivre leur avancement en temps réel et retrouver l’historique des interventions.</p>
+        <p data-fr="J’ai modélisé l’architecture de l’application et conçu une interface adaptée au travail des équipes de maintenance." data-en="I modeled the application architecture and designed an interface around the maintenance teams’ workflow.">J’ai modélisé l’architecture de l’application et conçu une interface adaptée au travail des équipes de maintenance.</p>
       </div>
-
-      <!-- Formulaire -->
-      <div class="contact-grid">
-        <div id="form-message" class="form-message" style="display:none;"></div>
-        <form class="contact-form"
-              action="https://formspree.io/f/xblkpyap"
-              method="POST">
-          <div class="form-row">
-            <label>Nom
-              <input type="text" name="name" placeholder="Votre nom" required>
-            </label>
-          </div>
-          <div class="form-row">
-            <label>Email
-              <input type="email" name="email" placeholder="votre@email.com" required>
-            </label>
-          </div>
-          <div class="form-row">
-            <label>Message
-              <textarea name="message" rows="5" placeholder="Votre message..." required></textarea>
-            </label>
-          </div>
-
-          <input type="text" name="_gotcha" style="display:none">
-          <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
-          <input type="hidden" name="_replyto" value="mohammedaminezn10@gmail.com">
-
-          <button type="submit" class="btn primary">
-            <i class="fa-solid fa-paper-plane"></i> Envoyer
-          </button>
-        </form>
-
-        <div class="contact-note">
-          <h3>Disponible pour collaborations</h3>
-          <p>Dév, montage vidéo, design — je réponds vite et je m’adapte à votre besoin.</p>
-          <ul>
-            <li><i class="fa-solid fa-check"></i> Devis rapide</li>
-            <li><i class="fa-solid fa-check"></i> Livraison soignée</li>
-            <li><i class="fa-solid fa-check"></i> Communication claire</li>
-          </ul>
-          <p class="mini">Ou écris-moi directement : <a href="mailto:mohammedaminezn10@gmail.com">mohammedaminezn10@gmail.com</a></p>
-        </div>
+    </details>
+    <details class="job">
+      <summary class="job-toggle">
+        <span class="date">JUIL — AOÛT 2024</span>
+        <span><span class="job-title" data-fr="Développement de BudgetTrack" data-en="BudgetTrack development">Développement de BudgetTrack</span><span class="company">International Technology Services</span></span>
+        <span class="job-side"><span class="place">Casablanca</span><span class="project-toggle"><span class="when-closed" data-fr="Consulter l’idée du projet" data-en="Explore the project idea">Consulter l’idée du projet</span><span class="when-open" data-fr="Masquer l’idée du projet" data-en="Hide the project idea">Masquer l’idée du projet</span></span></span>
+      </summary>
+      <div class="job-content">
+        <p data-fr="BudgetTrack aide les professionnels de la finance à planifier leurs budgets et à suivre leurs dépenses en temps réel. L’application conserve l’historique des dépenses pour faciliter leur analyse et le suivi des budgets." data-en="BudgetTrack helps finance professionals plan budgets and monitor spending in real time. The application keeps an expense history for easier analysis and budget tracking.">BudgetTrack aide les professionnels de la finance à planifier leurs budgets et à suivre leurs dépenses en temps réel. L’application conserve l’historique des dépenses pour faciliter leur analyse et le suivi des budgets.</p>
+        <p data-fr="J’ai participé à la conception et au développement de l’application pendant mon stage chez International Technology Services." data-en="I helped design and develop the application during my internship at International Technology Services.">J’ai participé à la conception et au développement de l’application pendant mon stage chez International Technology Services.</p>
       </div>
-    </div>
-  </section>
-
-</body>
-</html>
+    </details>
+  </div></section>
+  <section class="reveal"><div class="section-head"><div><span class="num">03 / STACK</span><h2 data-fr="Outils & savoir-faire" data-en="Tools & expertise">Outils & savoir-faire</h2></div></div><div class="skills"><div class="skill-group"><h3>Frontend</h3><p>Angular · React · Blazor · JavaScript · Responsive UI</p></div><div class="skill-group"><h3>Backend</h3><p>ASP.NET Core · Java · Spring Boot · Python · REST API</p></div><div class="skill-group"><h3>Data & Cloud</h3><p>Oracle · SQL Server · PostgreSQL · Azure · Docker</p></div><div class="skill-group"><h3>Engineering</h3><p>Clean Architecture · Git · Agile/Scrum · UML · Swagger</p></div></div></section>
+  <section id="certifications" class="reveal"><div class="section-head"><div><span class="num">04 / CERTIFICATIONS</span><h2 data-fr="Certifications obtenues" data-en="Earned certificates">Certifications obtenues</h2></div><p class="lead" data-fr="Une formation continue centrée sur le développement, le cloud, les données et les méthodes de travail." data-en="Continuous learning focused on development, cloud, data and modern delivery practices.">Une formation continue centrée sur le développement, le cloud, les données et les méthodes de travail.</p></div><div class="certs">
+    <article class="cert"><span class="cert-no">01</span><div><h3>Oracle Database 19c Administration</h3><p>Oracle</p></div></article>
+    <article class="cert"><span class="cert-no">02</span><div><h3>Programming for Everybody — Python</h3><p>Coursera</p></div></article>
+    <article class="cert"><span class="cert-no">03</span><div><h3>Software Design & Project Management</h3><p>Coursera</p></div></article>
+    <article class="cert"><span class="cert-no">04</span><div><h3>Virtual Networks in Azure</h3><p>Coursera</p></div></article>
+    <article class="cert"><span class="cert-no">05</span><div><h3>Java as a Second Language</h3><p>Coursera</p></div></article>
+    <article class="cert"><span class="cert-no">06</span><div><h3>Introduction to Git and GitHub</h3><p>Coursera</p></div></article>
+    <article class="cert"><span class="cert-no">07</span><div><h3>Docker, Kubernetes & OpenShift</h3><p>Coursera</p></div></article>
+    <article class="cert"><span class="cert-no">08</span><div><h3>React Basics</h3><p>Coursera</p></div></article>
+  </div></section>
+</main>
+<footer class="contact" id="contact"><div><span class="num">05 / CONTACT</span><h2 data-fr="Construisons quelque chose d'utile." data-en="Let's build something useful.">Construisons quelque chose d'utile.</h2><p class="small">© 2026 Mohammed Amine Zouane — Kénitra, Maroc</p></div><div class="contact-list"><a class="contact-item" href="mailto:mohammedaminezn10@gmail.com"><span>mohammedaminezn10@gmail.com</span><span>↗</span></a><div class="phone-wrap"><button class="phone-trigger" id="phone-trigger" type="button" aria-expanded="false" aria-controls="phone-actions"><span>+212 667 811 594</span><span class="chevron">⌄</span></button><div class="phone-actions" id="phone-actions"><a href="https://wa.me/212667811594" target="_blank" rel="noopener" data-fr="WhatsApp ↗" data-en="WhatsApp ↗">WhatsApp ↗</a><a class="call" href="tel:+212667811594" data-fr="Appeler ☎" data-en="Call ☎">Appeler ☎</a></div></div><a class="contact-item" href="https://www.linkedin.com/in/mohammed-amine-zouane-b99729316/" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a><span class="contact-disabled"><span>GitHub</span><small data-fr="MISE À JOUR EN COURS" data-en="UPDATE IN PROGRESS">MISE À JOUR EN COURS</small></span></div></footer>
+<script>
+  const button=document.querySelector('#lang');let current='fr';button.addEventListener('click',()=>{current=current==='fr'?'en':'fr';document.documentElement.lang=current;button.textContent=current==='fr'?'EN':'FR';document.querySelectorAll('[data-fr]').forEach(el=>el.textContent=el.dataset[current])});
+  const phoneTrigger=document.querySelector('#phone-trigger');const phoneActions=document.querySelector('#phone-actions');phoneTrigger.addEventListener('click',()=>{const open=phoneTrigger.getAttribute('aria-expanded')==='true';phoneTrigger.setAttribute('aria-expanded',String(!open));phoneActions.classList.toggle('open',!open)});document.addEventListener('click',event=>{if(!event.target.closest('.phone-wrap')){phoneTrigger.setAttribute('aria-expanded','false');phoneActions.classList.remove('open')}});document.addEventListener('keydown',event=>{if(event.key==='Escape'){phoneTrigger.setAttribute('aria-expanded','false');phoneActions.classList.remove('open');phoneTrigger.focus()}});
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
